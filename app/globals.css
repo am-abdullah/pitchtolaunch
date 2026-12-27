@@ -1,0 +1,101 @@
+@import "tailwindcss";
+body {
+  font-family: "Inter Variable", sans-serif;
+  color: #101d1a;
+}
+section {
+  scroll-margin-top: 76px;
+}
+.hero {
+  padding: clamp(52px, 5.3vw, 90px) 16px max(180px, 17vw);
+  background: url(/mountains.webp) center bottom/100% auto no-repeat;
+}
+h1 {
+  font-size: clamp(36px, 5.1vw, 84px);
+  line-height: 1.09;
+  letter-spacing: -0.065em;
+  font-weight: 750;
+  margin: 24px auto 22px;
+  text-wrap: balance;
+}
+h1 span {
+  color: #00845f;
+  white-space: nowrap;
+}
+p {
+  color: #515c60;
+  line-height: 1.65;
+}
+.hero p {
+  font-size: clamp(16px, 1.35vw, 19px);
+  letter-spacing: -0.015em;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0.85em 1.35em;
+  border-radius: 10px;
+  background: #007b57;
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 2px 4px #10251c12;
+}
+.hero .btn {
+  padding: 1em 1.55em;
+}
+.btn:hover {
+  background: #005e43;
+}
+.secondary {
+  background: white;
+  color: #15221e;
+  border: 1px solid #d3dad7;
+}
+.secondary:hover {
+  background: #f3faf6;
+}
+.wrap {
+  margin-inline: auto;
+  padding: 88px 24px;
+  width: min(100%, 1120px);
+}
+h2 {
+  font-weight: 730;
+  letter-spacing: -0.05em;
+  font-size: clamp(32px, 3.5vw, 50px);
+  line-height: 1.15;
+  text-align: center;
+  margin: 0 auto 42px;
+  text-wrap: balance;
+}
+h3 {
+  font-size: 21px;
+  font-weight: 680;
+  letter-spacing: -0.035em;
+  margin: 20px 0 12px;
+}
+article {
+  border: 1px solid #dbe5e0;
+  border-radius: 20px;
+  padding: 30px;
+  background: white;
+}
+@media (max-width: 767px) {
+  .hero {
+    padding-bottom: 30vw;
+    background-size: 135% auto;
+  }
+  .hero .btn {
+    max-width: 340px;
+    width: 100%;
+    margin: auto;
+  }
+  .wrap {
+    padding: 56px 20px;
+  }
+  .hero div:first-child {
+    font-size: 12px;
+  }
+}
