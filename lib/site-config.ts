@@ -1,6 +1,6 @@
 export const site = {
   name: "PitchToLaunch",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://pitchtolaunch.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://pitchtolaunch.pages.dev",
   booking: "https://calendar.app.google/STKhB9Qgk1pGQwYBA",
   prototype: "$100",
   minimum: 1000,
